@@ -143,9 +143,8 @@
       <section class="band lab" id="sql">
         <h2>Question a shop’s sales in SQL</h2>
         <p>
-          My e-commerce project is a relational database of customers, products and orders. This is a
-          simplified version with made-up numbers, running in your browser. Pick a question or write your own
-          query.
+          This is a small shop database with made-up numbers, running in your browser. Pick a question or
+          write your own query.
         </p>
         <div class="qs" id="qs"></div>
         <div class="bench">
@@ -166,84 +165,42 @@
 
       <section class="band">
         <h2>More projects</h2>
+
         <article class="work">
           <div>
-            <h3>E-commerce sales analysis</h3>
-            <p class="tools">Python, SQL, relational database design</p>
+            <h3>GST invoice matcher</h3>
+            <p class="tools">Python, Pandas, Streamlit, openpyxl, pytest</p>
             <a
               class="btn alt"
-              href="https://github.com/abdulqadeerqr-stack/ecommerce-sales-sql"
+              href="https://github.com/abdulqadeerqr-stack/gst-invoice-matcher"
               rel="noopener"
               >Code on GitHub</a
             >
           </div>
           <div>
             <p class="result">
-              <b>£9.77 million</b> net revenue, from 541,909 raw rows of real orders at a UK online gift shop
+              <b>95.1% found</b> of the invoice problems planted in made-up test data, against 50.1% for an
+              exact lookup
             </p>
             <p>
-              Eight queries on a database of customers, products, orders and order items. The top 10% of known
-              customers bring in 60% of known-customer revenue, and sales peak in November.
+              It compares a purchase register with GSTR-2B, the government’s list of what suppliers reported,
+              and shows how much input tax credit is safe to claim. Across 20 made-up sets of about 1,000
+              invoices each, 95.2% of its findings were right. It has not been tried on a real GSTR-2B file.
             </p>
+            <img
+              class="shot"
+              src="gst-matcher.png"
+              alt="GST invoice matcher showing tax credit in the books, credit safe to claim now, and a list of documents to fix"
+              width="1160"
+              height="800"
+              loading="lazy"
+            />
             <ul class="steps">
-              <li>JOINs</li>
-              <li>Subqueries</li>
-              <li>CTEs</li>
-              <li>Window functions</li>
-              <li>Eight business questions</li>
-            </ul>
-          </div>
-        </article>
-        <article class="work">
-          <div>
-            <h3>Sales forecasting</h3>
-            <p class="tools">Python, Pandas, NumPy, Statsmodels, Matplotlib</p>
-            <a class="btn alt" href="https://github.com/abdulqadeerqr-stack/sales-forecasting" rel="noopener"
-              >Code on GitHub</a
-            >
-          </div>
-          <div>
-            <p class="result">
-              <b>14% less error</b> than repeating last year’s sales, when ARIMA forecast all of 2017
-            </p>
-            <p>
-              ARIMA reached an MAE of $13,343 and an RMSE of $17,147. Exponential smoothing came close at
-              $13,729 and $17,691. For 2016, with only two years to learn from, ARIMA did no better than
-              repeating last year. The data is Tableau’s Superstore sample, a fictional company.
-            </p>
-            <ul class="steps">
-              <li>Total by month</li>
-              <li>Test stationarity</li>
-              <li>Fit both models</li>
-              <li>Choose on past years only</li>
-              <li class="end">Score on an unseen year</li>
-            </ul>
-          </div>
-        </article>
-        <article class="work">
-          <div>
-            <h3>Hyderabad house prices</h3>
-            <p class="tools">Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn</p>
-            <a
-              class="btn alt"
-              href="https://github.com/abdulqadeerqr-stack/hyderabad-house-prices"
-              rel="noopener"
-              >Code on GitHub</a
-            >
-          </div>
-          <div>
-            <p class="result"><b>R² of 0.81</b> on 456 listings the model had not seen</p>
-            <p>
-              A random forest predicts the asking price of a flat in my own city from its area, bedrooms,
-              location and amenities. RMSE is ₹37.7 lakh and MAE is ₹20.5 lakh. A few luxury homes push those
-              averages up: half of the predictions were within 15% of the listed price.
-            </p>
-            <ul class="steps">
-              <li>Remove 520 repeated rows</li>
-              <li>Keep similar listings together</li>
-              <li>Cross-validate</li>
-              <li>Compare with ridge regression</li>
-              <li class="end">Score once on the test set</li>
+              <li>Match the same invoice</li>
+              <li>Catch wrong numbers and dates</li>
+              <li>Catch wrong GSTINs</li>
+              <li>Check the claim rules</li>
+              <li class="end">Total the safe credit</li>
             </ul>
           </div>
         </article>
@@ -273,38 +230,27 @@
         </article>
         <article class="work">
           <div>
-            <h3>Superstore sales dashboard</h3>
-            <p class="tools">Python, Pandas, JavaScript</p>
-            <a
-              class="btn alt"
-              href="https://github.com/abdulqadeerqr-stack/superstore-dashboard"
-              rel="noopener"
+            <h3>Sales forecasting</h3>
+            <p class="tools">Python, Pandas, NumPy, Statsmodels, Matplotlib</p>
+            <a class="btn alt" href="https://github.com/abdulqadeerqr-stack/sales-forecasting" rel="noopener"
               >Code on GitHub</a
             >
           </div>
           <div>
             <p class="result">
-              <b>29.5% margin</b> at full price, while lines discounted by more than 20% lose money as a group
+              <b>14% less error</b> than repeating last year’s sales, when ARIMA forecast all of 2017
             </p>
             <p>
-              An interactive web dashboard with six views. Each one can be filtered by year, region, segment
-              and category. It uses Tableau’s Superstore sample, a fictional company.
+              ARIMA reached an MAE of $13,343 and an RMSE of $17,147. Exponential smoothing came close at
+              $13,729 and $17,691. For 2016, with only two years to learn from, ARIMA did no better than
+              repeating last year. The data is Tableau’s Superstore sample, a fictional company.
             </p>
-            <img
-              class="shot"
-              src="dashboard.png"
-              alt="Dashboard overview: sales, profit, margin and orders, with sales by month and by category"
-              width="1180"
-              height="760"
-              loading="lazy"
-            />
             <ul class="steps">
-              <li>Overview</li>
-              <li>Regions</li>
-              <li>Segments</li>
-              <li>Products</li>
-              <li>Year on year</li>
-              <li>Profitability</li>
+              <li>Total by month</li>
+              <li>Test stationarity</li>
+              <li>Fit both models</li>
+              <li>Choose on past years only</li>
+              <li class="end">Score on an unseen year</li>
             </ul>
           </div>
         </article>
