@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shaik Abdul Qadeer</title>
+    <meta
+      name="claude:search"
+      content="Personal portfolio website for Shaik Abdul Qadeer, covering data analytics, machine learning and generative AI work. Visitors read about five projects, run SQL on a sample shop database in the page, and find contact details. Illustrated with the Charminar at dusk above a skyline of chart bars. Also a resume site or profile page."
+    />
+    <meta
+      name="description"
+      content="Data analytics, machine learning and generative AI projects by Shaik Abdul Qadeer, Hyderabad."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@100..125,500..800&family=Mukta:wght@400;500;700&display=swap"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://abdulqadeerqr-stack.github.io/" />
+    <meta property="og:title" content="Shaik Abdul Qadeer" />
+    <meta property="og:description" content="Data analytics, machine learning and generative AI projects." />
+    <meta property="og:image" content="https://abdulqadeerqr-stack.github.io/preview.jpg" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233a123f'/%3E%3Cpath d='M6 26V17h5v9zM13.500 26V11h5v15zM21 26V6h5v20z' fill='%23ff8fb2'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header class="hero">
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a><a href="#sql">SQL lab</a><a href="#skills">Skills</a
+        ><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+      <svg class="city" id="city" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <svg
+        class="minar"
+        viewBox="0 0 560 640"
+        preserveAspectRatio="xMidYMax meet"
+        role="img"
+        aria-label="Illustration of the Charminar in Hyderabad at dusk"
+      >
+        <defs>
+          <linearGradient id="st" x1="0" x2="1">
+            <stop offset="0" stop-color="var(--edge)" />
+            <stop offset=".28" stop-color="var(--stone)" />
+            <stop offset="1" stop-color="var(--shade)" />
+          </linearGradient>
+          <g id="m">
+            <path d="M-25 640 L-20 150 H20 L25 640Z" />
+            <path d="M-17 150 L-15 92 H15 L17 150Z" />
+            <path d="M-34 318h68l-9 20h-50zM-31 232h62l-8 18h-46zM-28 150h56l-8 16h-40z" />
+            <path d="M-36 306h72v12h-72zM-33 221h66v11h-66zM-30 140h60v10h-60z" />
+            <path d="M-20 92 C-31 66 -12 52 0 34 C12 52 31 66 20 92Z" />
+            <path d="M-2 40V8H2V40z" />
+            <circle cy="20" r="5" />
+          </g>
+        </defs>
+        <circle cx="280" cy="250" r="172" fill="var(--sun)" opacity=".85" />
+        <g fill="var(--edge)" opacity=".75">
+          <use href="#m" transform="translate(188 92) scale(.86)" />
+          <use href="#m" transform="translate(372 92) scale(.86)" />
+        </g>
+        <path
+          fill="url(#st)"
+          fill-rule="evenodd"
+          d="M100 330H460V640H100Z M182 640V500C182 440 240 418 280 378C320 418 378 440 378 500V640Z"
+        />
+        <path
+          fill="none"
+          stroke="var(--edge)"
+          stroke-width="5"
+          d="M168 640V498C168 430 232 408 280 360C328 408 392 430 392 498V640"
+        />
+        <path fill="url(#st)" d="M100 262H460V334H100Z" />
+        <path fill="var(--edge)" d="M92 328H468V338H92ZM92 258H468V266H92Z" />
+        <g fill="var(--sun)">
+          <path d="M140 322V296q0-9 12-19q12 10 12 19V322z" />
+          <path d="M172 322V296q0-9 12-19q12 10 12 19V322z" />
+          <path d="M204 322V296q0-9 12-19q12 10 12 19V322z" />
+          <path d="M236 322V296q0-9 12-19q12 10 12 19V322z" />
+          <path d="M268 322V296q0-9 12-19q12 10 12 19V322z" />
+          <path d="M300 322V296q0-9 12-19q12 10 12 19V322z" />
+          <path d="M332 322V296q0-9 12-19q12 10 12 19V322z" />
+          <path d="M364 322V296q0-9 12-19q12 10 12 19V322z" />
+          <path d="M396 322V296q0-9 12-19q12 10 12 19V322z" />
+        </g>
+        <g fill="url(#st)">
+          <use href="#m" x="100" />
+          <use href="#m" x="460" />
+        </g>
+      </svg>
+      <div class="intro">
+        <img class="photo" src="photo.jpg" alt="Shaik Abdul Qadeer" width="132" height="132" />
+        <h1>Shaik Abdul Qadeer</h1>
+        <p>
+          I work across data analytics, machine learning and generative AI, building dashboards, forecasts and
+          tools that let people question their own data in plain language.
+        </p>
+        <div class="row">
+          <a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#sql">Run some SQL</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="band" id="projects">
+        <div class="lead">
+          <div>
+            <h2>InsightAI answers business questions from your own files</h2>
+            <p>
+              An AI-powered business intelligence assistant, live and still in development. People upload
+              their files, ask a question the way they would ask a colleague, and get an analysis they can
+              take away.
+            </p>
+            <p class="tools">Python, LLMs, SQL, RAG</p>
+            <div class="row">
+              <a class="btn" href="https://insightai-business-assistant.streamlit.app/" rel="noopener"
+                >Open the live app</a
+              >
+            </div>
+          </div>
+          <figure>
+            <img
+              class="shot"
+              src="insightai.jpg"
+              alt="InsightAI showing revenue by category as a bar chart, with a breakdown table below"
+              width="703"
+              height="704"
+            />
+            <figcaption>InsightAI breaking down its built-in sample dataset by category</figcaption>
+          </figure>
+        </div>
+        <ol class="flow">
+          <li><b>Upload</b>Excel, CSV or PDF files</li>
+          <li><b>Ask</b>An LLM interprets the natural-language question</li>
+          <li><b>Analyse</b>Python and SQL work on the data, RAG reads the documents</li>
+          <li><b>Take away</b>Interactive charts, a business summary and a downloadable report</li>
+        </ol>
+      </section>
+
+      <section class="band lab" id="sql">
+        <h2>Question a shop’s sales in SQL</h2>
+        <p>
+          My e-commerce project is a relational database of customers, products and orders. This is a
+          simplified version with made-up numbers, running in your browser. Pick a question or write your own
+          query.
+        </p>
+        <div class="qs" id="qs"></div>
+        <div class="bench">
+          <div>
+            <textarea id="query" aria-label="SQL query" spellcheck="false" autocapitalize="off"></textarea
+            ><button id="run" disabled>Run query</button>
+          </div>
+          <div class="out">
+            <div id="msg" role="status">Loading the database…</div>
+            <div class="scroll" id="res" tabindex="0" aria-label="Query result"></div>
+          </div>
+        </div>
+        <p class="schema">
+          Tables: customers (customer_id, name, city), products (product_id, name, category, price), orders
+          (order_id, customer_id, product_id, quantity, order_date)
+        </p>
+      </section>
+
+      <section class="band">
+        <h2>More projects</h2>
+        <article class="work">
+          <div>
+            <h3>E-commerce sales analysis</h3>
+            <p class="tools">Python, SQL, relational database design</p>
+            <a
+              class="btn alt"
+              href="https://github.com/abdulqadeerqr-stack/ecommerce-sales-sql"
+              rel="noopener"
+              >Code on GitHub</a
+            >
+          </div>
+          <div>
+            <p class="result">
+              <b>£9.77 million</b> net revenue, from 541,909 raw rows of real orders at a UK online gift shop
+            </p>
+            <p>
+              Eight queries on a database of customers, products, orders and order items. The top 10% of known
+              customers bring in 60% of known-customer revenue, and sales peak in November.
+            </p>
+            <ul class="steps">
+              <li>JOINs</li>
+              <li>Subqueries</li>
+              <li>CTEs</li>
+              <li>Window functions</li>
+              <li>Eight business questions</li>
+            </ul>
+          </div>
+        </article>
+        <article class="work">
+          <div>
+            <h3>Sales forecasting</h3>
+            <p class="tools">Python, Pandas, NumPy, Statsmodels, Matplotlib</p>
+            <a class="btn alt" href="https://github.com/abdulqadeerqr-stack/sales-forecasting" rel="noopener"
+              >Code on GitHub</a
+            >
+          </div>
+          <div>
+            <p class="result">
+              <b>14% less error</b> than repeating last year’s sales, when ARIMA forecast all of 2017
+            </p>
+            <p>
+              ARIMA reached an MAE of $13,343 and an RMSE of $17,147. Exponential smoothing came close at
+              $13,729 and $17,691. For 2016, with only two years to learn from, ARIMA did no better than
+              repeating last year. The data is Tableau’s Superstore sample, a fictional company.
+            </p>
+            <ul class="steps">
+              <li>Total by month</li>
+              <li>Test stationarity</li>
+              <li>Fit both models</li>
+              <li>Choose on past years only</li>
+              <li class="end">Score on an unseen year</li>
+            </ul>
+          </div>
+        </article>
+        <article class="work">
+          <div>
+            <h3>Hyderabad house prices</h3>
+            <p class="tools">Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn</p>
+            <a
+              class="btn alt"
+              href="https://github.com/abdulqadeerqr-stack/hyderabad-house-prices"
+              rel="noopener"
+              >Code on GitHub</a
+            >
+          </div>
+          <div>
+            <p class="result"><b>R² of 0.81</b> on 456 listings the model had not seen</p>
+            <p>
+              A random forest predicts the asking price of a flat in my own city from its area, bedrooms,
+              location and amenities. RMSE is ₹37.7 lakh and MAE is ₹20.5 lakh. A few luxury homes push those
+              averages up: half of the predictions were within 15% of the listed price.
+            </p>
+            <ul class="steps">
+              <li>Remove 520 repeated rows</li>
+              <li>Keep similar listings together</li>
+              <li>Cross-validate</li>
+              <li>Compare with ridge regression</li>
+              <li class="end">Score once on the test set</li>
+            </ul>
+          </div>
+        </article>
+        <article class="work">
+          <div>
+            <h3>Sales and operations dashboard</h3>
+            <p class="tools">Power BI, data analysis, data visualisation</p>
+          </div>
+          <div>
+            <p class="result">
+              <b>$12.64M in sales</b> broken down by year, category and market, with $1.47M in profit
+            </p>
+            <p>
+              Sales grew from $2.3M in 2012 to $4.3M in 2015. Technology was the biggest category at 37.5% of
+              sales, and Asia Pacific the biggest market at about $4.0M. I presented the dashboard and its
+              findings at Full Stack Academy.
+            </p>
+            <img
+              class="shot"
+              src="powerbi.png"
+              alt="Power BI dashboard: six headline figures, sales and profit by year, sales by category and sales by market"
+              width="862"
+              height="480"
+              loading="lazy"
+            />
+          </div>
+        </article>
+        <article class="work">
+          <div>
+            <h3>Superstore sales dashboard</h3>
+            <p class="tools">Python, Pandas, JavaScript</p>
+            <a
+              class="btn alt"
+              href="https://github.com/abdulqadeerqr-stack/superstore-dashboard"
+              rel="noopener"
+              >Code on GitHub</a
+            >
+          </div>
+          <div>
+            <p class="result">
+              <b>29.5% margin</b> at full price, while lines discounted by more than 20% lose money as a group
+            </p>
+            <p>
+              An interactive web dashboard with six views. Each one can be filtered by year, region, segment
+              and category. It uses Tableau’s Superstore sample, a fictional company.
+            </p>
+            <img
+              class="shot"
+              src="dashboard.png"
+              alt="Dashboard overview: sales, profit, margin and orders, with sales by month and by category"
+              width="1180"
+              height="760"
+              loading="lazy"
+            />
+            <ul class="steps">
+              <li>Overview</li>
+              <li>Regions</li>
+              <li>Segments</li>
+              <li>Products</li>
+              <li>Year on year</li>
+              <li>Profitability</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="band about" id="skills">
+        <h2>What I work with</h2>
+        <div class="cols">
+          <div>
+            <h3>Analytics and BI</h3>
+            <p>
+              Python, SQL, Excel, Pivot Tables, Power Query, DAX, Power BI and Tableau, for data cleaning,
+              joins, aggregations and visualisation.
+            </p>
+          </div>
+          <div>
+            <h3>Machine learning</h3>
+            <p>
+              Pandas, NumPy and Scikit-learn, for exploratory analysis, feature engineering, linear and
+              logistic regression, classification and model evaluation.
+            </p>
+          </div>
+          <div>
+            <h3>Generative AI</h3>
+            <p>
+              LLM API integration, prompt engineering, retrieval-augmented generation, embeddings and vector
+              databases, for building AI applications.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="band two" id="experience">
+        <div>
+          <h2>Experience</h2>
+          <h3>Data Science Intern</h3>
+          <p>Full Stack Academy, Hyderabad, September to December 2026</p>
+          <ul>
+            <li>
+              Prepared datasets, explored them and built machine learning models for predictive analysis with
+              Python, Pandas, NumPy and Scikit-learn.
+            </li>
+            <li>Reported business metrics with SQL joins and aggregations and Excel Pivot Tables.</li>
+            <li>Built interactive Power BI and Tableau dashboards for trend analysis and decision-making.</li>
+            <li>Worked with LLMs and RAG on document understanding and information retrieval.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Education</h2>
+          <ul>
+            <li><b>MBA</b>, in progress<br />Osmania University</li>
+            <li><b>B.Com in Business Analytics</b><br />Osmania University, Hyderabad</li>
+          </ul>
+          <h2>Certifications</h2>
+          <ul>
+            <li><b>Data Scientist</b><br />Full Stack Academy</li>
+            <li><b>Data Analyst</b><br />Full Stack Academy</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="band" id="contact">
+      <h2>Have a role or a dataset in mind?</h2>
+      <p>
+        I’m based in Hyderabad, India. Write to me at
+        <a href="mailto:abdulqadeerqr@gmail.com">abdulqadeerqr@gmail.com</a>.
+      </p>
+      <div class="row">
+        <a class="btn" href="https://www.linkedin.com/in/shaik-abdul-qadeer-721a59295/" rel="noopener"
+          >LinkedIn</a
+        ><a class="btn" href="https://github.com/abdulqadeerqr-stack" rel="noopener">GitHub</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
