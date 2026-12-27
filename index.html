@@ -110,7 +110,12 @@
               their files, ask a question the way they would ask a colleague, and get an analysis they can
               take away.
             </p>
-            <p class="tools">Python, LLMs, SQL, RAG</p>
+            <p>
+              Its answers are checked against SQL. On 27 questions it went from 20 correct to all 27, after
+              fixes made using those same questions. On a file it had never been tested on, with 9,994 rows,
+              it got 15 of 15 right in one run.
+            </p>
+            <p class="tools">Python, Pandas, Gemini API, RAG, Streamlit, 43 automatic tests</p>
             <div class="row">
               <a class="btn" href="https://insightai-business-assistant.streamlit.app/" rel="noopener"
                 >Open the live app</a
@@ -123,15 +128,18 @@
               src="insightai.jpg"
               alt="InsightAI showing revenue by category as a bar chart, with a breakdown table below"
               width="703"
-              height="704"
+              height="691"
             />
             <figcaption>InsightAI breaking down its built-in sample dataset by category</figcaption>
           </figure>
         </div>
         <ol class="flow">
           <li><b>Upload</b>Excel, CSV or PDF files</li>
-          <li><b>Ask</b>An LLM interprets the natural-language question</li>
-          <li><b>Analyse</b>Python and SQL work on the data, RAG reads the documents</li>
+          <li><b>Ask</b>Type a question in plain English, about data or documents</li>
+          <li>
+            <b>Analyse</b>Gemini writes pandas code, a safety checker approves it, and pandas calculates every
+            number
+          </li>
           <li><b>Take away</b>Interactive charts, a business summary and a downloadable report</li>
         </ol>
       </section>
