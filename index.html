@@ -168,6 +168,46 @@
 
         <article class="work">
           <div>
+            <h3>Telangana electric vehicle forecast</h3>
+            <p class="tools">Python, Pandas, Statsmodels, Matplotlib, pytest</p>
+            <a
+              class="btn alt"
+              href="https://github.com/abdulqadeerqr-stack/telangana-ev-forecast"
+              rel="noopener"
+              >Code on GitHub</a
+            >
+          </div>
+          <div>
+            <p class="result">
+              <b>4,605 or 2,855 electric cars</b> in January 2027, depending on whether the state keeps its
+              road tax waiver
+            </p>
+            <p>
+              Published on 27 December 2026, before the month began, so anyone can check it. For two-wheelers
+              the forecast is 10,694 if the waiver is kept and 4,364 if it ends. Over 36 months of testing,
+              the model’s error was 23.5% for cars and 24.5% for two-wheelers. That only slightly beats
+              assuming no change (24.1% and 27.1%), because sales jump when policy changes. The “waiver ends”
+              case is based on drops after three earlier tax or subsidy cuts.
+            </p>
+            <img
+              class="shot"
+              src="ev-forecast.png"
+              alt="Monthly electric car and two-wheeler registrations in Telangana since 2023, with both January 2027 forecasts and their likely ranges"
+              width="1560"
+              height="624"
+              loading="lazy"
+            />
+            <ul class="steps">
+              <li>Government Vahan data</li>
+              <li>Average five simple forecasts</li>
+              <li>Test on 36 months</li>
+              <li>Forecast both tax outcomes</li>
+              <li class="end">Check against January’s numbers</li>
+            </ul>
+          </div>
+        </article>
+        <article class="work">
+          <div>
             <h3>GST invoice matcher</h3>
             <p class="tools">Python, Pandas, Streamlit, openpyxl, pytest</p>
             <a
@@ -226,32 +266,6 @@
               height="480"
               loading="lazy"
             />
-          </div>
-        </article>
-        <article class="work">
-          <div>
-            <h3>Sales forecasting</h3>
-            <p class="tools">Python, Pandas, NumPy, Statsmodels, Matplotlib</p>
-            <a class="btn alt" href="https://github.com/abdulqadeerqr-stack/sales-forecasting" rel="noopener"
-              >Code on GitHub</a
-            >
-          </div>
-          <div>
-            <p class="result">
-              <b>14% less error</b> than repeating last year’s sales, when ARIMA forecast all of 2017
-            </p>
-            <p>
-              ARIMA reached an MAE of $13,343 and an RMSE of $17,147. Exponential smoothing came close at
-              $13,729 and $17,691. For 2016, with only two years to learn from, ARIMA did no better than
-              repeating last year. The data is Tableau’s Superstore sample, a fictional company.
-            </p>
-            <ul class="steps">
-              <li>Total by month</li>
-              <li>Test stationarity</li>
-              <li>Fit both models</li>
-              <li>Choose on past years only</li>
-              <li class="end">Score on an unseen year</li>
-            </ul>
           </div>
         </article>
       </section>
