@@ -6,6 +6,6 @@ Plain HTML, CSS and JavaScript with no build step. The SQL lab runs SQLite in th
 
 - `index.html`: the content
 - `style.css`: the look
-- `script.js`: the skyline drawing and the SQL lab
+- `script.js`: the SQL lab
 
 To run it, open `index.html` in a browser.

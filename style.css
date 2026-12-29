@@ -1,25 +1,12 @@
 :root {
-  color-scheme: light dark;
-  --bg: light-dark(#fff, #1b0b20);
-  --ink: light-dark(#2c1030, #fbeff2);
-  --soft: light-dark(#654a68, #cdb3cc);
-  --line: light-dark(#e6d8e4, #4a2d50);
-  --pink: light-dark(#c9155a, #ff7da6);
-  --blush: light-dark(#ffe6df, #301437);
-  --plum: #3a123f;
-  --sky1: light-dark(#ffc59b, #351445);
-  --sky2: light-dark(#f58fa0, #a83a70);
-  --bar: light-dark(#e2708f, #742a5c);
-  --stone: light-dark(#5a1f55, #1f0a26);
-  --shade: light-dark(#3a123f, #140619);
-  --edge: light-dark(#a04a78, #6d2f68);
-  --sun: light-dark(#fff1d6, #ffd9c9);
-}
-:root[data-theme="light"] {
   color-scheme: light;
-}
-:root[data-theme="dark"] {
-  color-scheme: dark;
+  --bg: #fff;
+  --ink: #2c1030;
+  --soft: #654a68;
+  --line: #e6d8e4;
+  --pink: #c9155a;
+  --blush: #fdefea;
+  --plum: #3a123f;
 }
 * {
   box-sizing: border-box;
@@ -103,16 +90,9 @@ a {
 }
 
 .hero {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(var(--sky1), var(--sky2) 78%);
-  min-height: min(720px, 94vh);
-  display: flex;
-  flex-direction: column;
+  background: var(--blush);
 }
 nav {
-  position: relative;
-  z-index: 2;
   display: flex;
   flex-wrap: wrap;
   gap: 0 24px;
@@ -129,48 +109,29 @@ nav a:hover {
   text-decoration: underline;
 }
 .intro {
-  position: relative;
-  z-index: 2;
-  padding: clamp(20px, 5vw, 72px) max(5vw, 16px, calc((100vw - 1240px) / 2));
+  padding: clamp(24px, 5vw, 72px) max(5vw, 16px, calc((100vw - 1240px) / 2)) clamp(48px, 7vw, 96px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.intro > div {
   display: grid;
   gap: 20px;
   justify-items: start;
-}
-.intro > * {
-  max-width: min(520px, 48vw);
+  max-width: 640px;
 }
 .intro p {
   font-size: 20px;
   line-height: 1.45;
 }
 .photo {
-  width: 132px;
-  height: 132px;
+  flex: none;
+  width: 220px;
+  height: 220px;
   border-radius: 50%;
   object-fit: cover;
-  border: 4px solid var(--sun);
-}
-.city rect {
-  fill: var(--bar);
-}
-.city polyline {
-  fill: none;
-  stroke: var(--sun);
-  stroke-width: 3;
-  vector-effect: non-scaling-stroke;
-}
-.city {
-  position: absolute;
-  inset: auto 0 0;
-  width: 100%;
-  height: 34%;
-}
-.minar {
-  position: absolute;
-  bottom: 0;
-  right: max(2vw, calc((100vw - 1240px) / 2 - 20px));
-  height: 92%;
-  max-width: 50vw;
+  border: 6px solid #fff;
 }
 
 .lead {
@@ -197,7 +158,7 @@ nav a:hover {
 }
 .flow li:nth-child(4) {
   background: var(--pink);
-  color: light-dark(#fff, #2c1030);
+  color: #fff;
 }
 .flow b {
   display: block;
@@ -372,7 +333,7 @@ figcaption {
 }
 .steps li:last-child.end {
   background: var(--pink);
-  color: light-dark(#fff, #2c1030);
+  color: #fff;
 }
 
 .about {
@@ -408,7 +369,7 @@ figcaption {
   margin-top: 40px;
 }
 footer {
-  background: linear-gradient(var(--sky2), var(--sky1));
+  background: var(--blush);
 }
 footer h2 {
   margin-bottom: 14px;
@@ -428,24 +389,14 @@ footer p {
   .cols {
     grid-template-columns: minmax(0, 1fr);
   }
-  .hero {
-    min-height: 0;
-    padding-bottom: 350px;
-  }
-  .intro > * {
-    max-width: 560px;
-  }
   .intro {
-    padding-block: 16px 30px;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 24px;
   }
-  .minar {
-    height: 350px;
-    max-width: 92vw;
-    right: 50%;
-    transform: translateX(50%);
-  }
-  .city {
-    height: 210px;
+  .photo {
+    width: 140px;
+    height: 140px;
   }
   textarea {
     height: 300px;

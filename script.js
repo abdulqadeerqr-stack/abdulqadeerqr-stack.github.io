@@ -1,15 +1,5 @@
 const $ = (id) => document.getElementById(id);
 
-// ---------- Hero picture: a skyline of chart bars with a trend line ----------
-
-const heights = [
-  70, 96, 84, 120, 104, 138, 126, 160, 142, 172, 150, 186, 168, 196, 176, 150, 190, 166, 204, 182, 158, 194,
-  212, 188,
-];
-const bars = heights.map((h, i) => `<rect x="${i * 50 + 4}" y="${300 - h}" width="42" height="${h}"/>`);
-const points = heights.map((h, i) => `${i * 50 + 25},${268 - h}`);
-$("city").innerHTML = bars.join("") + `<polyline points="${points.join(" ")}"/>`;
-
 // ---------- SQL lab: the questions a visitor can pick ----------
 
 const questions = [
